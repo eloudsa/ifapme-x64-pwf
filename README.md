@@ -7,7 +7,7 @@ Ce dépôt contient les labos du cours **Programmation Web Frontend**, destiné 
 Les labos sont regroupés par session de formation. Le dossier d'une session est ajouté au dépôt au moment où elle est vue en cours.
 
 ```
-slides/                      les slides de chaque session (PDF)
+handing-notes/               les notes de cours (PDF)
 labos/
   session-1/                 sessions 1 et 2 : JavaScript dans la console
     ..._Session_1_labos.pdf  les énoncés des labos de la session
@@ -25,12 +25,19 @@ labos/
         labo-1-1.js
         labo-1-2.js
         labo-1-3.js
+examen-01-12-2026/           l'examen du 1er décembre 2026
+  README.md                  l'énoncé
+  index.html                 la page (fournie)
+  style.css                  sa mise en forme (fournie)
+  main.js                    c'est ici que vous codez
+  backup.js                  copie locale des produits, si l'API ne répond pas
 ```
 
-- Le dossier `slides/` contient un PDF de slides par session.
+- Le dossier `handing-notes/` contient les notes de cours en PDF.
 - Un dossier `labos/session-N/` par session de formation, avec le PDF des énoncés de ses labos.
 - Un dossier `labo-X/` par labo vu durant la session.
 - Un fichier `labo-X-Y.js` par niveau (ou exercice) du labo.
+- Un dossier `examen-JJ-MM-AAAA/` par examen, avec son énoncé dans `README.md`.
 
 Les exercices sont écrits en JavaScript « vanilla », sans dépendance ni étape de compilation.
 
@@ -63,6 +70,8 @@ Attention : cette commande efface toutes les modifications faites dans le clone.
 4. Écrivez votre code dans `main.js` et enregistrez : la page se recharge seule.
 
 Pour tester une solution, copiez le contenu de `solutions/labo-X-Y.js` dans `main.js`.
+
+L'examen se lance de la même façon : ouvrez le dossier `examen-01-12-2026/` et lancez `index.html` avec Live Server.
 
 ## Sessions 1 et 2 : un fichier dans la console
 

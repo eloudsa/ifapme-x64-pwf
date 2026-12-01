@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Le catalogue de la boutique</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="backup.js" defer></script>
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <h1>Le catalogue de la boutique</h1>
+    <p id="summary" class="summary">Chargement des produits…</p>
+
+    <nav class="filters">
+      <button class="filter" data-category="all">Tous</button>
+      <button class="filter" data-category="beauty">Beauté</button>
+      <button class="filter" data-category="fragrances">Parfums</button>
+      <button class="filter" data-category="furniture">Mobilier</button>
+      <button class="filter" data-category="groceries">Épicerie</button>
+    </nav>
+
+    <label class="search"
+      >Rechercher <input id="search" type="text" placeholder="Titre du produit"
+    /></label>
+
+    <section id="grid" class="grid"></section>
+  </body>
+</html>
